@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+/* tabela */
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 400px;
+}
+
+/* células */
+td, th {
+    border: 1px solid black;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* cabeçalho */
+th {
+    background-color: #3b5998;
+    color: white;
+}
+
+/* linhas pares */
+tr:nth-child(even) {
+    background-color: #8b9dc3;
+}
+
+/* linhas ímpares */
+tr:nth-child(odd) {
+    background-color: #dfe3ee;
+}
+
+/* hover */
+tr:hover {
+    background-color: white !important;
+    color: #FF4500;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
